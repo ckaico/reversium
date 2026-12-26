@@ -1,6 +1,6 @@
 ---
 name: viral-format
-description: Method for a short-form format from links the user pastes: hook timing, loop point, text pattern, pacing. The structure, not the footage, and nothing from behind a login.
+description: "Method for a short-form format from links the user pastes: hook timing, loop point, text pattern, pacing. The structure, not the footage, and nothing from behind a login."
 ---
 
 # Viral-format method

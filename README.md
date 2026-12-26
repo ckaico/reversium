@@ -18,19 +18,15 @@ Every run ends in the same document shape: `TARGET · INSIDE · FOUND · PLAN ·
 
 ## Install
 
-Requires Node 20+ or Bun. Until the first npm publish, run from a clone: `bun install && bun run build`, then point your MCP client at `bin/reversium.js`.
+In Claude Code, one line:
 
-```bash
-npx reversium           # after publish; or: bunx reversium
+```
+/plugin install reversium --marketplace ckaico/reversium
 ```
 
-Claude Code, `.mcp.json` in your project:
+Then try `/reversium:bullshit` with a link to any hyped tool, or `/reversium:reverse` with something you own. You need Node 20 or later. No account, no build step.
 
-```json
-{ "mcpServers": { "reversium": { "command": "npx", "args": ["-y", "reversium"] } } }
-```
-
-Skills: copy `skills/` into `.claude/skills/` (or install this repo as a plugin). `/reverse` is the entry point; `/reversium` and `/rev` are aliases.
+Claude Code before 2.1.275 takes two lines: `/plugin marketplace add ckaico/reversium`, then `/plugin install reversium@reversium`. Any other MCP host runs `npx -y github:ckaico/reversium` over stdio, without the skills.
 
 ## What it does that a chat window doesn't
 
@@ -63,7 +59,7 @@ Nothing leaves your machine. No accounts, no telemetry, no cloud. `teardown_rend
 ```bash
 bun install
 bun run smoke      # starts the server over stdio and exercises every tool in a temp dir
-bun run build      # dist/index.js for the npm bin
+bun run build      # rebuilds plugin/dist, which is committed
 ```
 
 ## Status

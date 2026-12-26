@@ -1,4 +1,4 @@
 node_modules/
-dist/
+/dist/
 .reversium/
 .DS_Store

@@ -1,6 +1,6 @@
 ---
 name: device
-description: Method for hardware you own: identify the link, capture it, pair with the app teardown, design the bridge, cost the parts. Lead domain.
+description: "Method for hardware you own: identify the link, capture it, pair with the app teardown, design the bridge, cost the parts. Lead domain."
 ---
 
 # Device method

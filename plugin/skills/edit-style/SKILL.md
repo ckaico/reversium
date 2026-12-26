@@ -1,6 +1,6 @@
 ---
 name: edit-style
-description: Method for one editor's or channel's cutting style across several pieces: measured, averaged, written as a ruleset you can apply.
+description: "Method for one editor's or channel's cutting style across several pieces: measured, averaged, written as a ruleset you can apply."
 ---
 
 # Edit-style method

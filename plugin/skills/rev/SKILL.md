@@ -5,4 +5,4 @@ description: Alias of /reverse. Reverse engineer everything you lawfully have.
 
 # /rev
 
-Alias. Read and follow `skills/reverse/SKILL.md` exactly.
+Alias. Read `../reverse/SKILL.md`, next to this skill's own folder, and follow it exactly.

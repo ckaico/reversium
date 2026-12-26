@@ -1,6 +1,6 @@
 ---
 name: company
-description: Method for a business seen from the outside: reach, offer, retain, from public surfaces only. Output is a system diagram and a one-channel plan.
+description: "Method for a business seen from the outside: reach, offer, retain, from public surfaces only. Output is a system diagram and a one-channel plan."
 ---
 
 # Company method

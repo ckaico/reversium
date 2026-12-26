@@ -1,6 +1,6 @@
 ---
 name: film-ad
-description: Method for a film scene, ad or trailer you can lawfully watch: cut points, shot lengths, lens pattern, sound entries, the hold. Output is a shootable plan.
+description: "Method for a film scene, ad or trailer you can lawfully watch: cut points, shot lengths, lens pattern, sound entries, the hold. Output is a shootable plan."
 ---
 
 # Film / ad method

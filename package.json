@@ -1,6 +1,6 @@
 {
   "name": "reversium",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Reverse engineer everything you lawfully have. Saved, versioned blueprints and a build-and-compare loop, as an MCP server. Built on REA for software.",
   "license": "Apache-2.0",
   "type": "module",
@@ -9,15 +9,14 @@
   },
   "files": [
     "bin",
-    "dist",
-    "skills",
+    "plugin",
     "AUP.md",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
     "dev": "bun run src/index.ts",
-    "build": "bun build src/index.ts --outdir dist --target node --format esm",
+    "build": "bun build src/index.ts --outdir plugin/dist --target node --format esm && cp site/teardown-template.html plugin/site/",
     "smoke": "bun run scripts/smoke.ts",
     "prepublishOnly": "bun run build"
   },

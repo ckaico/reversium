@@ -18,7 +18,7 @@ import { challenge, verify, headersRead, isVerified } from "./ownsite.js";
 import { renderTeardown } from "./render.js";
 import { SCORE_KEYS, SCORE_HELP, problems, saveVerdict, listVerdicts, type VerdictInput } from "./verdict.js";
 
-const server = new McpServer({ name: "reversium", version: "0.1.0" });
+const server = new McpServer({ name: "reversium", version: "0.1.1" });
 
 const text = (s: string) => ({ content: [{ type: "text" as const, text: s }] });
 const json = (o: unknown) => text(JSON.stringify(o, null, 2));

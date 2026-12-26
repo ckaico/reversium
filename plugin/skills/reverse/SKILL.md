@@ -1,6 +1,6 @@
 ---
 name: reverse
-description: Reverse engineer everything you lawfully have. Entry point: classify the target, confirm lawful access, run the right domain method, save blueprint v1. Aliases: /reversium, /rev.
+description: "Reverse engineer everything you lawfully have. Entry point: classify the target, confirm lawful access, run the right domain method, save blueprint v1. Aliases: /reversium, /rev."
 ---
 
 # /reverse <target>
@@ -16,7 +16,7 @@ You are running Reversium. The target is a file path, a URL, or a phrase. Work i
    - Confirm: nothing comes from behind a login, a leak or an NDA.
    Build the `attestation` from the answers. If any answer is no or unclear, stop and say which clause of `AUP.md` applies. Do not argue the user into a yes.
 
-3. **Run the domain method.** Read `skills/<domain>/SKILL.md` and follow it. For `software`, call `rea_handoff` first; REA does the unpacking and protocol work, Reversium keeps the blueprint.
+3. **Run the domain method.** Read `../<domain>/SKILL.md`, next to this skill's own folder, and follow it. For `software`, call `rea_handoff` first; REA does the unpacking and protocol work, Reversium keeps the blueprint.
 
 4. **Save v1.** Call `blueprint_create` with sections in the standard shape: `TARGET`, `INSIDE`, `FOUND`, `PLAN`, `LOOP`, `RULES`, plus any domain keys the method adds (`TRAFFIC`, `PARTS`, `CUTS`, `REACH`). Write what you observed, not what you assume; mark guesses as guesses.
 

@@ -1,0 +1,6 @@
+{
+  "name": "reversium",
+  "metadata": { "description": "Reversium: blueprints and verdicts for Claude Code." },
+  "owner": { "name": "Christian Kai" },
+  "plugins": [{ "name": "reversium", "source": "./plugin", "description": "Blueprints of anything you lawfully have, a build-and-compare loop, and /bullshit verdicts on public tools." }]
+}

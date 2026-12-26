@@ -1,0 +1,10 @@
+{
+  "name": "reversium",
+  "version": "0.1.1",
+  "description": "Reverse engineer anything you lawfully have into a saved, versioned blueprint, then compare your own build against it. Includes /bullshit: a scored, sourced verdict on any public tool or repo.",
+  "author": { "name": "Christian Kai", "url": "https://github.com/ckaico" },
+  "homepage": "https://reversium.com",
+  "repository": "https://github.com/ckaico/reversium",
+  "license": "Apache-2.0",
+  "mcpServers": { "reversium": { "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/dist/index.js"] } }
+}
